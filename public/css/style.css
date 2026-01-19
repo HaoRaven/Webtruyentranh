@@ -1,0 +1,83 @@
+/* ===== VIDEO BÌA ===== */
+/* ===== HERO ===== */
+/* ===== HERO VIDEO ===== */
+.hero {
+    position: relative;
+    width: 100%;
+    height: 70vh; /* cố định chiều cao */
+    min-height: 420px;
+    overflow: hidden;
+    background: #000;
+}
+
+/* VIDEO TOÀN CẢNH */
+.hero-video {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 100%;
+    height: auto;
+    transform: translate(-50%, -50%);
+    object-fit: cover;
+}
+
+/* Video dọc */
+@media (max-aspect-ratio: 16/9) {
+    .hero-video {
+        width: auto;
+        height: 100%;
+    }
+}
+
+/* LỚP PHỦ */
+.hero-overlay {
+    position: relative;
+    z-index: 2;
+    height: 100%;
+    background: transparent; /* Hoặc rgba(0,0,0,0) */
+    display: flex;
+    align-items: center;
+}
+
+/* ////////////////////////////////////////////////////////////////////////// */
+/* ===== TRUYỆN NỔI BẬT ===== */
+/* CARD TRUYỆN */
+/* CARD TRUYỆN */
+.truyen-card {
+    border-radius: 14px;
+    overflow: hidden;
+    height: 100%;
+    transition: 0.3s;
+}
+
+.truyen-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+/* ẢNH TRUYỆN – CỐ ĐỊNH */
+.truyen-img {
+    width: 100%;
+    height: 260px;        /* 🔥 CỐ ĐỊNH CHIỀU CAO */
+    object-fit: cover;   /* 🔥 KHÔNG MÉO ẢNH */
+}
+
+/* BODY */
+.truyen-title {
+    font-weight: 600;
+    height: 44px;        /* cố định title */
+    overflow: hidden;
+}
+
+.truyen-price {
+    color: #dc3545;
+    font-weight: 700;
+}
+
+
+/* HOVER */
+.truyen-card:hover {
+    transform: translateY(-4px);
+    transition: 0.3s;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
